@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria De Material E Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div>
+        <header class="headercabeca">
+            <div>
+                <a href="index.html">
+                    <h1 class="titulo">Diretoria De Material E Patrimônio</h1>
+                </a>
+            </div>
+
+            <div>
+                <a href="fornecimentorecorrente.html">
+                    <h2 class="subtitulo">
+                        Bens de fornecimento recorrente na instituição 
+                    </h2>
+                </a>
+            </div>
+
+            <h3 class="titulosecao">Mobiliário para copa</h3>
+        </header>
+    </div>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/Copa/mesa-copa.png"
+                alt="Mesa de copa"
+            >
+            <figcaption>Mesa</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesacopa.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/Copa/cadeira.png"
+                alt="Cadeira"
+            >
+            <figcaption>Cadeira</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/cadeiracopa.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/Copa/paneleiro-em-aco.png"
+                alt="Paneleiro em aço"
+            >
+            <figcaption>Paneleiro</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/paneleiro.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/Copa/balcao-em-aco.png"
+                alt="Balcão em aço"
+            >
+            <figcaption>Balcão </figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/balcao.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela do pop-up -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>

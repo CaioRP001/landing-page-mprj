@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div>
+        <header class="headercabeca">
+            <div>
+                <a href="index.html">
+                    <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+                </a>
+            </div>
+
+            <div>
+                <a href="permanentesprocessodepadronizacao.html">
+                    <h2 class="subtitulo">
+                        Bens permanentes em processo de padronização na instituição
+                    </h2>
+                </a>
+            </div>
+
+            <h3 class="titulosecao">Mobiliário de escritório</h3>
+        </header>
+    </div>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/mesa-para-escritorio-tipo-plataforma-02-lugares.png"
+                alt="Mesa para escritório tipo plataforma de dois lugares"
+            >
+            <figcaption>Mesa para escritório tipo plataforma</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/estacaoplataforma.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/mesatrapezoidal.png"
+                alt="Mesa trapezoidal para escritório"
+            >
+            <figcaption>Mesa trapezoidal</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/trapezoidal.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/mesa-para-reuniao-semi-oval.png"
+                alt="Mesa para reunião semioval"
+            >
+            <figcaption>Mesa para reunião semioval</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesasemioval.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/mesa-para-reuniao.png"
+                alt="Mesa para reunião"
+            >
+            <figcaption>Mesa para reunião</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesareuniaoredonda.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 5 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/mesa14.png"
+                alt="Mesa reta de 1,40 m Inova"
+            >
+            <figcaption>Mesa reta de 1,40 m</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesainova.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 6 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/mobiliariodeescritorio/ovaladapequena.png"
+                alt="Mesa de reunião semioval pequena"
+            >
+            <figcaption>Mesa de reunião semioval pequena</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesaovalpeq.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela do pop-up -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>
+```

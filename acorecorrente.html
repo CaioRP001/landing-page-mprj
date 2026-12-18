@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div>
+        <header class="headercabeca">
+            <div>
+                <a href="index.html">
+                    <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+                </a>
+            </div>
+
+            <div>
+                <a href="fornecimentorecorrente.html">
+                    <h2 class="subtitulo">Bens de fornecimento recorrente na instituição</h2>
+                </a>
+            </div>
+
+            <h3 class="titulosecao">Mobiliário em aço</h3>
+        </header>
+    </div>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img src="imagens/padronizadoefornecimentorecorrente/aco/armario-alto.png" alt="Armário alto">
+            <figcaption>Armário alto</figcaption>
+
+            <div class="grupo-botoes">
+                <button type="button" class="botao-popup"
+                    data-imagem="imagens\especificacao\armarioaltoa.png">
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img src="imagens/padronizadoefornecimentorecorrente/aco/armario-roupeiro-12-portas.png" alt="Armário roupeiro de 12 portas">
+            <figcaption>Armário roupeiro 12 portas</figcaption>
+
+            <div class="grupo-botoes">
+                <button type="button" class="botao-popup"
+                    data-imagem="imagens/especificacao/roupeiro.png">
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="coluna">
+            <img src="imagens/padronizadoefornecimentorecorrente/aco/arquivo.png" alt="Arquivo em aço">
+            <figcaption>Arquivo</figcaption>
+
+            <div class="grupo-botoes">
+                <button type="button" class="botao-popup"
+                    data-imagem="imagens\especificacao\arquivo.png">
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="coluna">
+            <img src="imagens/padronizadoefornecimentorecorrente/aco/estante.png" alt="Estante em aço">
+            <figcaption>Estante</figcaption>
+
+            <div class="grupo-botoes">
+                <button type="button" class="botao-popup"
+                    data-imagem="imagens\especificacao\estante.png">
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 5 -->
+        <div class="coluna">
+            <img src="imagens/padronizadoefornecimentorecorrente/aco/armario-tipo-roupeiro-2-portas.png" alt="Armário tipo roupeiro de 2 portas">
+            <figcaption>Armário roupeiro 2 portas</figcaption>
+
+            <div class="grupo-botoes">
+                <button type="button" class="botao-popup"
+                   data-imagem="imagens/especificacao/armarioroupeiro.png">
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela do pop-up -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="headercabeca">
+        <a href="index.html">
+            <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+        </a>
+
+        <a href="padronizaçãodemandaspecifica.html">
+            <h2 class="subtitulo">
+                Bens permanentes padronizados de fornecimento por demanda específica
+            </h2>
+        </a>
+
+        <h3 class="titulosecao">Claviculários</h3>
+    </header>
+
+    <main class="galeria-grid">
+        <article class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/claviculario/claviculario-em-aluminio-20-chaves.png"
+                alt="Claviculário em alumínio para 20 chaves"
+            >
+            <figcaption>Claviculário em alumínio para 20 chaves</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/claviculario20.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </article>
+
+        <article class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/claviculario/claviculario-em-aluminio-30-chaves.png"
+                alt="Claviculário em alumínio para 30 chaves"
+            >
+            <figcaption>Claviculário em alumínio para 30 chaves</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/claviculario30.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </article>
+
+        <article class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/claviculario/claviculario-em-aluminio-50-chaves.png"
+                alt="Claviculário em alumínio para 50 chaves"
+            >
+            <figcaption>Claviculário em alumínio para 50 chaves</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/claviculario50.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </article>
+
+        <article class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/claviculario/claviculario-em-metal-500-chaves.png"
+                alt="Claviculário em metal para 500 chaves"
+            >
+            <figcaption>Claviculário em metal para 500 chaves</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/claviculario500.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </article>
+    </main>
+
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>

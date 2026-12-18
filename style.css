@@ -1,0 +1,138 @@
+.headercabeca {
+background-image: url("imagens/capas/cabecalho/Fachada\ do\ MPRJ\ em\ tom\ bordô\ \(1\).png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+.titulo{
+    font-size: 60px;
+    font-weight: 20px;
+    color: #f7f7f7;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+   
+.subtitulo{
+    font-weight: 300px;
+    font-size: 30px;
+    color:  #f4e0a5;
+    text-align: center;
+    transform: translateY(-20px);
+    font-family: Arial, sans-serif;
+}
+
+.titulosecao {
+    font-size: 25px;
+    font-weight: 15px;
+    color:  #f4e0a5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transform: translateY(-20px);
+}
+.imagemcapa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    transform: translateY(-20px)
+}
+.imagemcapa img {
+    width: 500px;
+    height: auto;
+    border-radius: 15px;
+    background-color: #f2f2f2;
+    transition: transform 0.3s ease;
+}
+.imagemcapa img:hover {
+    transform: scale(1.05);
+}
+.corpo{
+    background-color: #E0DDDD;
+}
+.imagemBPDE {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.imagemBPDE img {
+    width: calc(100% - 30px);
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.imagemBPDE img:hover{
+
+    transform: scale(1.05);
+}
+
+figcaption {
+    text-align: flex;
+    text-decoration: none;
+    font-family: sans-serif
+    
+}
+.nome-produto, figcaption{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+a {
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    color: #602626;
+    font-size: 20px;
+}
+/* Container que gerencia a distribuição automática */
+/* 1. Adicionado padding nas laterais para afastar a galeria das bordas da página */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 50px 40px 0 40px; ; /* 40px de espaçamento nas laterais esquerda/direita da página */
+  box-sizing: border-box;
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+/* 2. Mudamos a imagem para 100% para que ela e os botões usem o mesmo tamanho da coluna */
+.coluna img {
+  width: 100%; /* Agora ocupa toda a largura disponível da coluna */
+  height: auto;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  object-fit: contain;
+}
+/* 3. Ajuste do contêiner dos botões */
+.grupo-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    width: 80%;
+    margin: 10px auto 0;
+}
+
+.grupo-botoes button {
+    flex: 1;
+    padding: 6px 4px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #f9f9f9;
+}
+.galeria-grid2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 50px 40px 0 40px; ; /* 40px de espaçamento nas laterais esquerda/direita da página */
+  box-sizing: border-box;
+}

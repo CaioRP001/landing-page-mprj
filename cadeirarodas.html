@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div>
+        <header class="headercabeca">
+            <div>
+                <a href="index.html">
+                    <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+                </a>
+            </div>
+
+            <div>
+                <a href="padronizaçãodemandaspecifica.html">
+                    <h2 class="subtitulo">
+                        Bens permanentes padronizados de fornecimento por demanda específica
+                    </h2>
+                </a>
+            </div>
+
+            <h3 class="titulosecao">Cadeiras de rodas</h3>
+        </header>
+    </div>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/cadeirasderoda/cadeira-de-rodas.png"
+                alt="Cadeira de rodas"
+            >
+            <figcaption>Cadeira de rodas</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/cadeirarodas.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/cadeirasderoda/cadeira-de-rodas-para-obeso.png"
+                alt="Cadeira de rodas para obeso"
+            >
+            <figcaption>Cadeira de rodas para obeso</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/cadeirarodasbeso.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela do pop-up -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="headercabeca">
+        <div>
+            <a href="index.html">
+                <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+            </a>
+        </div>
+
+        <div>
+            <a href="padronizaçãodemandaspecifica.html">
+                <h2 class="subtitulo">
+                    Bens permanentes padronizados de fornecimento por demanda específica
+                </h2>
+            </a>
+        </div>
+
+        <h3 class="titulosecao">Carros de transporte</h3>
+    </header>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/carrosdetransporte/carrinho-com-3-bandejas.png"
+                alt="Carrinho para transporte de material com 3 bandejas"
+            >
+            <figcaption>Carrinho para transporte de material com 3 bandejas</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/carrinho3bandejas.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/carrosdetransporte/carrinho-para-transporte.png"
+                alt="Carrinho para transporte de material"
+            >
+            <figcaption>Carrinho para transporte de material</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/carrinhotransporte.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/carrosdetransporte/carrinho-para-transporte-de-material-com-4-bandejas.png"
+                alt="Carrinho para transporte de material com 4 bandejas"
+            >
+            <figcaption>Carrinho para transporte de material com 4 bandejas</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/carrinho4bandejas.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="coluna">
+            <img
+                src="imagens/padronizadoefornecimentopordemandaespecifica/carrosdetransporte/carrinho-para-transporte-de-material-sistema-sobe-escadas-6-rodas.png"
+                alt="Carrinho de 6 rodas para transporte de material com sistema para subir escadas"
+            >
+            <figcaption>
+                Carrinho de 6 rodas para transporte de material com sistema para subir escadas
+            </figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/carrinho6rodas.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela que exibe a imagem -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>

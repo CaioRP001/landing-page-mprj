@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Diretoria de Material e Patrimônio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="DMP" content="Catálogo de materiais da Gerência de Patrimônio">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div>
+        <header class="headercabeca">
+            <div>
+                <a href="index.html">
+                    <h1 class="titulo">Diretoria de Material e Patrimônio</h1>
+                </a>
+            </div>
+
+            <div>
+                <a href="permanentesprocessodepadronizacao.html">
+                    <h2 class="subtitulo">
+                        Bens permanentes em processo de padronização na instituição
+                    </h2>
+                </a>
+            </div>
+
+            <h3 class="titulosecao">Área externa</h3>
+        </header>
+    </div>
+
+    <main class="galeria-grid">
+        <!-- Imagem 1 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/poltrona-em-fibra-sintetica-2-lugares-para-area-externa.png"
+                alt="Poltrona em fibra sintética"
+            >
+            <figcaption>Poltrona em fibra sintética</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/poltronasexterna.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/sofa-em-fibra-sintetica-2-lugares-para-area-externa.png"
+                alt="Sofá de dois lugares em fibra sintética"
+            >
+            <figcaption>Sofá em fibra sintética</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/sofa2areaexterna.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/mesa-lateral-em-fibra-sintetica-para-area-externa.png"
+                alt="Mesa lateral em fibra sintética"
+            >
+            <figcaption>Mesa lateral em fibra sintética</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/lateralfibra.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/ombrelone-em-poliester.png"
+                alt="Ombrelone em poliéster"
+            >
+            <figcaption>Ombrelone em poliéster</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/ombrelone.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 5 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/cadeiras-em-aluminio.png"
+                alt="Cadeiras em alumínio"
+            >
+            <figcaption>Cadeiras em alumínio</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/cadeiraaluminio.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 6 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/mesa-em-aluminio.png"
+                alt="Mesa em alumínio"
+            >
+            <figcaption>Mesa em alumínio</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/mesaaluminio.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagem 7 -->
+        <div class="coluna">
+            <img
+                src="imagens/processodepadronizaçãoepordemandaespecifica/areaexterna/banco-namoradeira.png"
+                alt="Banco namoradeira"
+            >
+            <figcaption>Banco namoradeira em alumínio</figcaption>
+
+            <div class="grupo-botoes">
+                <button
+                    type="button"
+                    class="botao-popup"
+                    data-imagem="imagens/especificacao/namoradeira.png"
+                >
+                    Especificação
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Janela do pop-up -->
+    <dialog class="modal-imagem" id="modalImagem">
+        <button
+            type="button"
+            class="fechar-modal"
+            id="fecharModal"
+            aria-label="Fechar"
+        >
+            &times;
+        </button>
+
+        <h2 id="tituloModal"></h2>
+        <img id="imagemModal" src="" alt="">
+    </dialog>
+</body>
+
+</html>
